@@ -1,5 +1,10 @@
 const NEWS_DB = [
     {
+        country: "MD",
+        date: "30 iunie 2026",
+        content: "Postul de radio <b>Radio Moldova</b> a pornit în Cărpineni pe frecvența 96,0 MHz. Postul emite cu RDS [Radio___][Moldova_][96,0_MHz], PI [1201]."
+    },
+    {
         country: "RO",
         date: "28 martie 2026",
         content: "Postul de radio \"<a href=\"https://suceavaevanghelica.com/2026/01/16/reteaua-rve-a-mai-adaugat-inca-trei-locatii/\" target=\"_blank\">R.Vocea Evangheliei</a>\" a început să emită în Bârlad pe frecvența 103,3 MHz (fosta licență Jurnal FM). Emite cu PI [EFFF], RDS : [__RVE___][song_ID] si RT: rve.ro."
