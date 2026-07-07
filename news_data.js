@@ -1,5 +1,10 @@
 const NEWS_DB = [
     {
+        country: "RO",
+        date: "6 iulie 2026",
+        content: "Postul de radio \"<b>Radio Someș</b>\" a început să emită în probe la Dorohoi, pe frecvența 93,9 MHz."
+    },
+    {
         country: "MD",
         date: "30 iunie 2026",
         content: "Postul de radio <b>Radio Moldova</b> a pornit în Cărpineni pe frecvența 96,0 MHz. Postul emite cu RDS [Radio___][Moldova_][96,0_MHz], PI [1201]."
