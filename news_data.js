@@ -21,13 +21,38 @@ const NEWS_DB = [
     },
     {
         country: "MD",
-        date: "7 octombrie 2026",
-        content: "<b>Consiliul Audiovizualului</b> a scos la <a href=\"https://telegraph.md/23-de-frecvente-radio-scoase-la-concurs-in-republica-moldova-lista-localitatilor/\" target=\"_blank\" class=\"highlight\">concurs 23 de frecvențe radio</a>, cu depunerea dosarelor până pe 21 octombrie 2026: Căușeni <span class=\"freq-style\">87,8 MHz</span> și <span class=\"freq-style\">88,4 MHz</span>, Glodeni <span class=\"freq-style\">89,0 MHz</span>, <span class=\"freq-style\">98,4 MHz</span> și <span class=\"freq-style\">102,5 MHz</span>, Larga <span class=\"freq-style\">89,8 MHz</span>, Dezghingea <span class=\"freq-style\">91,0 MHz</span>, Drochia <span class=\"freq-style\">91,4 MHz</span>, Briceni <span class=\"freq-style\">94,9 MHz</span>, Dondușeni <span class=\"freq-style\">95,8 MHz</span> și <span class=\"freq-style\">99,7 MHz</span>, Baurci <span class=\"freq-style\">95,9 MHz</span>, Bălți <span class=\"freq-style\">96,1 MHz</span>, Rîșcani <span class=\"freq-style\">97,0 MHz</span>, Anenii Noi <span class=\"freq-style\">98,1 MHz</span> și <span class=\"freq-style\">103,4 MHz</span>, Șoldănești <span class=\"freq-style\">99,1 MHz</span>, Lipcani <span class=\"freq-style\">101,7 MHz</span> ș.a."
+        date: "8 noiembrie 2026",
+        content: "Conform unui bandscan postat pe <a href=\"https://forum.frosat.net/index.php?showtopic=12460&view=findpost&p=212413\" target=\"_blank\" class=\"highlight\">forumul Frocus</a> (traseul Chișinău – Peresecina – Orhei – Bălți – Rîșcani), la Bălți nu se mai aud <b>Cultura Divină</b> pe <span class=\"freq-style\">88,5 MHz</span> și <b>Diaspora FM</b> pe <span class=\"freq-style\">97,8 MHz</span> (fără emisie)."
+    },
+    {
+        country: "MD",
+        date: "5 noiembrie 2026",
+        content: "<a href=\"https://consiliuaudiovizual.md/news/2-posturi-radio-isi-extind-aria-de-emisie-ca-a-acordat-2-frecvente-radio-noi-in-urma-unui-concurs/\" target=\"_blank\" class=\"highlight\">Consiliul Audiovizualului</a> a acordat 2 din cele 23 de frecvențe scoase la concurs: <b>Radio Moldova Muzical</b> – <span class=\"freq-style\">96,1 MHz</span> Bălți (a concurat cu postul nou \"Rekord Nord\") și <b>Radio Dar</b> – <span class=\"freq-style\">105,1 MHz</span> Mingir, r-nul Hîncești (a concurat cu postul nou \"Radio Pro Mingir\"). Pentru celelalte 21 de frecvențe nu au fost depuse dosare."
+    },
+    {
+        country: "MD",
+        date: "29 octombrie 2026",
+        content: "Postul de radio <b>Cultura Divină</b> a început să emită la Căușeni pe frecvența <span class=\"freq-style\">93,0 MHz</span>. Din septembrie, pe această frecvență se auzea doar o purtătoare nemodulată (<a href=\"https://forum.frosat.net/index.php?showtopic=12460&view=findpost&p=212386\" target=\"_blank\" class=\"highlight\">Frocus</a>)."
+    },
+    {
+        country: "MD",
+        date: "9 octombrie 2026",
+        content: "<b>Kiss FM</b> Chișinău (<span class=\"freq-style\">100,9 MHz</span>) este bruiat în zona Criuleni – Orheiul Vechi de <b>Dorojnoe Radio</b> de la Voronkovo (Rîbnița, stânga Nistrului), care emite pe aceeași frecvență (<a href=\"https://forum.frosat.net/index.php?showtopic=12460&view=findpost&p=212349\" target=\"_blank\" class=\"highlight\">Frocus</a>)."
+    },
+    {
+        country: "MD",
+        date: "6 octombrie 2026",
+        content: "<a href=\"https://consiliuaudiovizual.md/news/2-posturi-radio-isi-extind-aria-de-emisie-ca-a-acordat-2-frecvente-radio-noi-in-urma-unui-concurs/\" target=\"_blank\" class=\"highlight\">Consiliul Audiovizualului</a> a scos la concurs 23 de frecvențe radio (dosare până pe 21 octombrie): Căușeni <span class=\"freq-style\">87,8 MHz</span>, Căușeni <span class=\"freq-style\">88,4 MHz</span>, Glodeni <span class=\"freq-style\">89,0 MHz</span>, Larga (r-nul Briceni) <span class=\"freq-style\">89,8 MHz</span>, Dezghingea (UTAG) <span class=\"freq-style\">91,0 MHz</span>, Drochia <span class=\"freq-style\">91,4 MHz</span>, Briceni <span class=\"freq-style\">94,9 MHz</span>, Dondușeni <span class=\"freq-style\">95,8 MHz</span>, Baurci (UTAG) <span class=\"freq-style\">95,9 MHz</span>, Bălți <span class=\"freq-style\">96,1 MHz</span>, Rîșcani <span class=\"freq-style\">97,0 MHz</span>, Taraclia <span class=\"freq-style\">97,5 MHz</span>, Anenii Noi <span class=\"freq-style\">98,1 MHz</span>, Glodeni <span class=\"freq-style\">98,4 MHz</span>, Șoldănești <span class=\"freq-style\">99,1 MHz</span>, Dondușeni <span class=\"freq-style\">99,7 MHz</span>, Lipcani <span class=\"freq-style\">101,7 MHz</span>, Glodeni <span class=\"freq-style\">102,5 MHz</span>, Anenii Noi <span class=\"freq-style\">103,4 MHz</span>, Basarabeasca <span class=\"freq-style\">105,0 MHz</span>, Mingir (r-nul Hîncești) <span class=\"freq-style\">105,1 MHz</span>, Otaci <span class=\"freq-style\">106,3 MHz</span>, Ocnița <span class=\"freq-style\">107,3 MHz</span>."
     },
     {
         country: "RO",
         date: "6 octombrie 2026",
         content: "Postul de radio <b>Hit FM</b> emite în Craiova pe frecvența <span class=\"freq-style\">96,8 MHz</span> (300 W, cu autorizare CNA). În zonă mai are și Horezu pe <span class=\"freq-style\">95,1 MHz</span> (100 W). Din decembrie, Craiova are propriul ID de stație (<a href=\"https://forum.softpedia.com/topic/1236083-hitfm/page__st__198\" target=\"_blank\" class=\"highlight\">Softpedia</a>)."
+    },
+    {
+        country: "MD",
+        date: "2 octombrie 2026",
+        content: "La Comrat, posturile <b>Radio 7</b> (<span class=\"freq-style\">98,4 MHz</span>) și <b>Radio Noroc</b> (<span class=\"freq-style\">99,5 MHz</span>) emit din nou normal, după ce o perioadă se auzea doar purtătoarea nemodulată (<a href=\"https://forum.frosat.net/index.php?showtopic=12460&view=findpost&p=212341\" target=\"_blank\" class=\"highlight\">Frocus</a>)."
     },
     {
         country: "RO",
@@ -38,6 +63,16 @@ const NEWS_DB = [
         country: "MD",
         date: "30 iunie 2026",
         content: "Postul de radio <b>Radio Moldova</b> a pornit în Cărpineni pe frecvența 96,0 MHz. Postul emite cu RDS [Radio___][Moldova_][96,0_MHz], PI [1201]."
+    },
+    {
+        country: "MD",
+        date: "29 iunie 2026",
+        content: "La Hîncești, <b>Love Radio</b> pe <span class=\"freq-style\">97,4 MHz</span> emite doar purtătoare nemodulată, iar <b>Radio Noroc</b> pe <span class=\"freq-style\">106,2 MHz</span> nu mai emite (<a href=\"https://forum.frosat.net/index.php?showtopic=12460&view=findpost&p=212151\" target=\"_blank\" class=\"highlight\">Frocus</a>)."
+    },
+    {
+        country: "MD",
+        date: "25 iunie 2026",
+        content: "Postul de radio <b>Radio Moldova Comrat</b> a început să emită la Baurci (Ceadîr-Lunga), pe frecvența <span class=\"freq-style\">107,5 MHz</span> (<a href=\"https://forum.frosat.net/index.php?showtopic=12460&view=findpost&p=212145\" target=\"_blank\" class=\"highlight\">Frocus</a>)."
     },
     {
         country: "RO",
