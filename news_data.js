@@ -1,6 +1,11 @@
 const NEWS_DB = [
     {
         country: "RO",
+        date: "14 decembrie 2026",
+        content: "Postul de radio <b>Europa FM</b> a început să emită la Zărnești (jud. Brașov) pe frecvența <span class=\"freq-style\">88,2 MHz</span> și la Făget (jud. Timiș) pe frecvența <span class=\"freq-style\">100,9 MHz</span>. Frecvența de la Făget (5 kW, amplasament Coșevița) a fost câștigată la <a href=\"https://cna.ro/IMG/pdf/Anexa_la_Decizia_489-21.05.2025_concurs_radio.pdf\" target=\"_blank\" class=\"highlight\">concursul CNA din 2025</a>."
+    },
+    {
+        country: "RO",
         date: "13 decembrie 2026",
         content: "Rețeaua <b>Virgin Radio România</b> începe să-și schimbe RDS-ul înainte de rebranding: conform <a href=\"https://forum.softpedia.com/topic/264080-virgin-radio-romania/page__st__10026\" target=\"_blank\" class=\"highlight\">forumului Softpedia</a>, la Suceava (<span class=\"freq-style\">97,1 MHz</span>) PS-ul a rămas gol, iar la Arad, Deva și Brașov (<span class=\"freq-style\">92,5 MHz</span>) RDS-ul a fost scos complet. Constanța și Tulcea afișează încă VIRGIN."
     },
