@@ -1,6 +1,36 @@
 const NEWS_DB = [
     {
         country: "RO",
+        date: "13 decembrie 2026",
+        content: "Rețeaua <b>Virgin Radio România</b> începe să-și schimbe RDS-ul înainte de rebranding: conform <a href=\"https://forum.softpedia.com/topic/264080-virgin-radio-romania/page__st__10026\" target=\"_blank\" class=\"highlight\">forumului Softpedia</a>, la Suceava (<span class=\"freq-style\">97,1 MHz</span>) PS-ul a rămas gol, iar la Arad, Deva și Brașov (<span class=\"freq-style\">92,5 MHz</span>) RDS-ul a fost scos complet. Constanța și Tulcea afișează încă VIRGIN."
+    },
+    {
+        country: "RO",
+        date: "10 decembrie 2026",
+        content: "<b>Virgin Radio România</b> renunță la brandul Virgin de la 1 ianuarie 2027, deoarece licența de utilizare a mărcii expiră pe 31 decembrie 2026. Conform <a href=\"https://www.paginademedia.ro/stiri-media/virgin-radio-dispare-din-romania-23045536\" target=\"_blank\" class=\"highlight\">Paginademedia</a>, echipa și programele rămân aceleași. Pe radio21.ro se anunță revenirea numelui <b>Radio 21</b>, cu noua identitate vizuală, schimbare care trebuie aprobată de CNA."
+    },
+    {
+        country: "RO",
+        date: "13 noiembrie 2026",
+        content: "Postul de radio <b>Ercis FM</b> din Iași (<span class=\"freq-style\">97,4 MHz</span>) a anunțat în emisie că va muta antena pe un nou amplasament, fără a preciza încă data și locația (<a href=\"https://forum.softpedia.com/topic/1198536-ercis-fm-romania/page__st__54\" target=\"_blank\" class=\"highlight\">Softpedia</a>)."
+    },
+    {
+        country: "RO",
+        date: "9 noiembrie 2026",
+        content: "Postul de radio <a href=\"https://www.paginademedia.ro/stiri-media/euronews-radio-lansare-22978322\" target=\"_blank\" class=\"highlight\">Euronews Radio</a> a început oficial emisia în București, pe frecvența <span class=\"freq-style\">107,3 MHz</span> (frecvență câștigată la concursul CNA din iulie 2025). Studioul este în clădirea bibliotecii Universității Politehnica, iar matinalul \"Dimineața bună\" este prezentat de Nadina Zisu, George Mihalcea și Denisa Cotor."
+    },
+    {
+        country: "MD",
+        date: "7 octombrie 2026",
+        content: "<b>Consiliul Audiovizualului</b> a scos la <a href=\"https://telegraph.md/23-de-frecvente-radio-scoase-la-concurs-in-republica-moldova-lista-localitatilor/\" target=\"_blank\" class=\"highlight\">concurs 23 de frecvențe radio</a>, cu depunerea dosarelor până pe 21 octombrie 2026: Căușeni <span class=\"freq-style\">87,8 MHz</span> și <span class=\"freq-style\">88,4 MHz</span>, Glodeni <span class=\"freq-style\">89,0 MHz</span>, <span class=\"freq-style\">98,4 MHz</span> și <span class=\"freq-style\">102,5 MHz</span>, Larga <span class=\"freq-style\">89,8 MHz</span>, Dezghingea <span class=\"freq-style\">91,0 MHz</span>, Drochia <span class=\"freq-style\">91,4 MHz</span>, Briceni <span class=\"freq-style\">94,9 MHz</span>, Dondușeni <span class=\"freq-style\">95,8 MHz</span> și <span class=\"freq-style\">99,7 MHz</span>, Baurci <span class=\"freq-style\">95,9 MHz</span>, Bălți <span class=\"freq-style\">96,1 MHz</span>, Rîșcani <span class=\"freq-style\">97,0 MHz</span>, Anenii Noi <span class=\"freq-style\">98,1 MHz</span> și <span class=\"freq-style\">103,4 MHz</span>, Șoldănești <span class=\"freq-style\">99,1 MHz</span>, Lipcani <span class=\"freq-style\">101,7 MHz</span> ș.a."
+    },
+    {
+        country: "RO",
+        date: "6 octombrie 2026",
+        content: "Postul de radio <b>Hit FM</b> emite în Craiova pe frecvența <span class=\"freq-style\">96,8 MHz</span> (300 W, cu autorizare CNA). În zonă mai are și Horezu pe <span class=\"freq-style\">95,1 MHz</span> (100 W). Din decembrie, Craiova are propriul ID de stație (<a href=\"https://forum.softpedia.com/topic/1236083-hitfm/page__st__198\" target=\"_blank\" class=\"highlight\">Softpedia</a>)."
+    },
+    {
+        country: "RO",
         date: "6 iulie 2026",
         content: "Postul de radio \"<b>Radio Someș</b>\" a început să emită în probe la Dorohoi, pe frecvența 93,9 MHz."
     },
@@ -8,6 +38,11 @@ const NEWS_DB = [
         country: "MD",
         date: "30 iunie 2026",
         content: "Postul de radio <b>Radio Moldova</b> a pornit în Cărpineni pe frecvența 96,0 MHz. Postul emite cu RDS [Radio___][Moldova_][96,0_MHz], PI [1201]."
+    },
+    {
+        country: "RO",
+        date: "9 aprilie 2026",
+        content: "CNA a retras pe 7 aprilie licența postului <b>Gold FM</b> pentru neprezentarea dovezii de plată a amenzilor, iar pe 8 aprilie a respins cererea de rediscutare. Pe 9 aprilie, <a href=\"https://www.economica.net/?p=930568\" target=\"_blank\" class=\"highlight\">Curtea de Apel București</a> a suspendat decizia, astfel că Gold FM continuă să emită."
     },
     {
         country: "RO",
